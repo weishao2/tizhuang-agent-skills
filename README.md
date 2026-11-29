@@ -20,8 +20,6 @@ npx skills add weishao2/tizhuang-agent-skills --skill question-bank
 
 [Obsidian 题库](docs/local-bank/README.md) 保留原安装包、插件源码与使用说明。
 
-题库工作台暂时下架，后续安排请关注题庄官网。
-
 ## 免费额度
 
 未注册 Agent 50 题 / 24 小时。免费注册 150 题 / 天。前六次有效邀请依次增加 25、25、10、10、10、10 题 / 天，最高 240 题 / 天。实际剩余额度以账户为准。
